@@ -1,14 +1,7 @@
-function Greeting(props){
-  return <h1>Hello, I am {props.name}!</h1>
-}
+import Portfolio from './portfolio';
 
 function App() {
-  const name = "Jolo";
-
-  return <div>
-    <Greeting name="Joseph"/>
-    <Greeting name="Ryan"/>
-  </div>
+  return <Portfolio />
 }
 
 export default App;
